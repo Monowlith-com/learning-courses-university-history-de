@@ -2,9 +2,9 @@
 document_id: "university_history_de:_index"
 series_id: "university_history_de:_index"
 series_part: 2
-document_version: "0.1.10"
+document_version: "0.1.11"
 created: "2026-11-29"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Kursübersicht – Geschichte"
 author: "Stephan Kühn"
 document_type: "Kursübersicht"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 ## Ziel, Umfang und Bearbeitungsstand {#S1}
 
-Geschichte im Selbststudium. Der Kurs umfasst 128 Lektionen in 24 Modulen. Alle vorgesehenen Lektionen sind ausgearbeitet; die Übersicht verlinkt den vollständigen Kurs. Der Ausbau umfasst Epochenbreite, Bachelor-Projekt, Quellenbrücke, Master-Forschungsseminare und Wahlprofile.
+Geschichte im Selbststudium. Der Kurs umfasst 152 Lektionen in 30 Modulen. Alle vorgesehenen Lektionen sind ausgearbeitet; die Übersicht verlinkt den vollständigen Kurs. Der Ausbau umfasst Epochenbreite, Bachelor-Projekt, Quellenbrücke, Master-Forschungsseminare und Wahlprofile.
 
 ## Vorhandene Module und Lektionen {#S2}
 
@@ -228,6 +228,48 @@ Geschichte im Selbststudium. Der Kurs umfasst 128 Lektionen in 24 Modulen. Alle 
 - [M24-L3 – Umweltgeschichte, Evidenz und Maßstab](30-M24-L03.md)
 - [M24-L4 – Wissen, Klassifikation und Datenkritik](30-M24-L04.md)
 - [M24-L5 – Reproduzierbare Forschungsdaten und Seminarprodukt](30-M24-L05.md)
+
+### M25 – Historische Grundwissenschaften
+
+- [M25-L1 – Datierungssysteme und Chronologie](30-M25-L01.md)
+- [M25-L2 – Numismatik: Münzfund und Geldgebrauch](30-M25-L02.md)
+- [M25-L3 – Heraldik und genealogische Belege](30-M25-L03.md)
+- [M25-L4 – Prosopografie und Personenidentitäten](30-M25-L04.md)
+
+### M26 – Jüdische Geschichte und Kultur
+
+- [M26-L1 – Jüdische Gemeinden in der Vormoderne](30-M26-L01.md)
+- [M26-L2 – Emanzipation und jüdische Aufklärung](30-M26-L02.md)
+- [M26-L3 – Jüdische Migration, Sprachen und politische Vielfalt](30-M26-L03.md)
+- [M26-L4 – Jüdisches Leben nach 1945](30-M26-L04.md)
+
+### M27 – Vergleichende Landesgeschichte und Mikrogeschichte
+
+- [M27-L1 – Landesgeschichte und historische Räume](30-M27-L01.md)
+- [M27-L2 – Kataster, Karten und Besitzgeschichte](30-M27-L02.md)
+- [M27-L3 – Kommunale Rechnungen und Versorgung](30-M27-L03.md)
+- [M27-L4 – Mikrogeschichte und lokales Fallprojekt](30-M27-L04.md)
+
+### M28 – Quellenkompetenz und Forschungsplanung
+
+- [M28-L1 – Quellensprachen und Übersetzungsvergleich](30-M28-L01.md)
+- [M28-L2 – Forschungsliteratur und Kontroversen kartieren](30-M28-L02.md)
+- [M28-L3 – Pilotkorpus, Machbarkeit und Forschungsplan](30-M28-L03.md)
+- [M28-L4 – Peer-Review und Revision des Exposés](30-M28-L04.md)
+
+### M29 – Kultur- und Ideengeschichte
+
+- [M29-L1 – Ideengeschichte: Sprechakte und Kontext](30-M29-L01.md)
+- [M29-L2 – Kulturtransfer, Übersetzung und Aneignung](30-M29-L02.md)
+- [M29-L3 – Historische Praktiken und materielle Kultur](30-M29-L03.md)
+- [M29-L4 – Rezeption, Kanon und konkurrierende Deutungen](30-M29-L04.md)
+
+### M30 – Digitale Hermeneutik und Datenkritik
+
+- [M30-L1 – Digitale Hermeneutik: Stichprobe und Messfehler](30-M30-L01.md)
+- [M30-L2 – Record Linkage und Unsicherheit](30-M30-L02.md)
+- [M30-L3 – Historische Netzwerke und Überlieferungsbias](30-M30-L03.md)
+- [M30-L4 – Reproduzierbarer digitaler Forschungsbericht](30-M30-L04.md)
 
 ## Geplanter Lernweg {#S3}
 
